@@ -1,2 +1,2 @@
-# hello-world
-This repository is for practicing the GitHub flow
+# About Me
+I am Ifeoma Chukwudum, a cloud solutions enthusiast.
